@@ -61,20 +61,26 @@ This repository holds no game files, code or assets. You need your own copy.
 
 ## Play setups
 
-Measured on the tested PC on 2026-12-10. Game frames only; frame generation doubles what the screen shows.
+Measured on the tested PC. Game frames only; frame generation doubles what the screen shows.
 
 | Setup | What it is | Measured |
 |---|---|---|
-| **Steady 30** (recommended) | 30 fps cap | a 1 h 45 min session with no crash or freeze; frame numbers come with the next long session |
-| Steady 30, frame generation | 30 fps cap, FSR at 0.667, frame generation 2x | 29.6 game fps (about 59 on screen) over 15 min |
-| Uncapped | 60 fps cap | 38.6 fps average over 57 min, 30 or more 88% of the time; 10 pauses over a quarter second |
+| **Steady 30** (recommended) | 30 fps cap | a 1 h 45 min session with no crash or freeze (2026-12-10); frame numbers come with the next long session |
+| Steady 30, frame generation | 30 fps cap, FSR at 0.667, frame generation 2x | 29.6 game fps (about 59 on screen) over 15 min (2026-12-10) |
+| Uncapped | 60 fps cap, no upscaler or frame generation | 46.0 fps average over 55 min (see below); 1% low 18.9 fps; 1.2% of frames slower than 30 fps; longest 1.9 s |
+
+The Uncapped numbers are this release's first run, 2026-12-12: unzipped into a new folder, Mangrove.exe, Uncapped,
+Play, the story's opening played from the start. They cover the whole session, the menus, the shader preparation and
+the loading included; the playing alone averaged 45.2 fps over 51 minutes. Card and RAM use stayed level the whole
+hour; the frame rate eased from 49 to 41 as the scenes grew from about 3,500 to 6,300 draws a frame. The tested PC's
+graphics driver had already compiled these shaders once, so a new PC's first loading screen will take longer.
 
 ## Known limits
 
 - Rendering above 2560 × 1440 breaks the picture (blocky tiles and a seam), so the scene is made at 2560 × 1440 and
   scaled to the screen.
-- Short pauses still happen, about one every six minutes uncapped.
-- The first start is slow while shaders are made.
+- Short pauses still happen; the longest in the measured first run was 1.9 s.
+- The first start is slow while shaders are made: the menu and the first loading screen wait until they are.
 
 ## Build from source
 

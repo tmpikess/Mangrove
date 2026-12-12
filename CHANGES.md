@@ -24,6 +24,18 @@ fixes: what each one does, whether it is on, and what it measured.
 
 Most changes have a switch. The launcher sets them; its Settings screen lists them.
 
+## This release: 1212c (2026-12-12)
+
+The first release. What sets it apart from the builds before it:
+
+- **A first session plays like a later one.** The shipped pipeline list (Pipeline pre-warm, below) keeps the
+  pipelines the game draws with from the first start, so scenes no longer pause while each is made again. Without
+  it, a first session's frame rate sank as it went on.
+- **Nothing is recorded unless you ask.** The launcher's recording is off until you turn it on, and the slow-frame
+  probe is left out of release builds. Mangrove sends no data about you or your sessions anywhere; the one
+  download it makes is the upscaler libraries, and only after you say yes.
+- **Measured** as a new player would start it: the README's Uncapped numbers are this release's first run.
+
 ## The launcher
 
 New in Mangrove. Play setups, Live, the runtime view, Sessions, save copies and This PC are described in the
@@ -45,7 +57,7 @@ configuration file; it names no game itself.
 | **Tile-mapping race fix.** The graphics queue waits for streamed geometry copies before remapping the same memory. | Default | A fix for page-fault crashes on an RX 9070 XT. |
 | **Compiler crash guard.** A crash inside AMD's shader compiler costs one pipeline, named in the log, not the game. | Default | Not measured alone. |
 | **No shader freezes.** A draw whose shader is not built yet waits at most 8 ms a frame, then is skipped until it is ready. Something may appear a moment late. | Default | Made for the 11.8 s and 24 s freezes seen on 2026-12-08. |
-| **Pipeline pre-warm**. At the start, makes the pipelines earlier sessions drew with (up to 20,000) and keeps them, so a new scene does not pause while they are made. The first session builds the list; it helps from the second. | Default | Pipeline waits in play: 14, against 3,395 in the first minute of play without it. About 3 s more at the menu (4,379 pipelines); card memory not higher. |
+| **Pipeline pre-warm**. At the start, makes the pipelines earlier sessions drew with (up to 20,000) and keeps them, so a new scene does not pause while they are made. The release ships the list the tested PC's sessions wrote (5,013 pipelines, by number only: no shader code), so it helps from the first session; each session adds its own. | Default | Pipeline waits in play: 14, against 3,395 in the first minute of play without it. About 3 s more at the menu (4,379 pipelines); card memory not higher. A first session with the shipped list: 88 waits in 55 minutes, about 1 s in all. |
 | **Card-memory placement race**. | Always | Not measured alone. |
 | **Card-memory priorities.** Tells Windows which surfaces to keep on the card when memory runs short: render targets and frame generation first. | Default | Not measured alone. |
 | **One skin program left out**. Skips the program at which RX 9000 cards lost the device at one place in the game. | Off | With it on, one skin surface is not drawn. The crash has not been seen since 2026-12-08. |
