@@ -65,7 +65,7 @@ Measured on the tested PC. Game frames only; frame generation doubles what the s
 
 | Setup | What it is | Measured |
 |---|---|---|
-| **Steady 30** (recommended) | 30 fps cap | a 1 h 45 min session with no crash or freeze (2026-12-10); frame numbers come with the next long session |
+| **Steady 30** (recommended) | 30 fps cap | 30 fps 87% of the time over 90 min of play, no crash or visual glitch (an earlier build; see below) |
 | Steady 30, frame generation | 30 fps cap, FSR at 0.667, frame generation 2x | 29.6 game fps (about 59 on screen) over 15 min (2026-12-10) |
 | Uncapped | 60 fps cap, no upscaler or frame generation | 46.0 fps average over 55 min (see below); 1% low 18.9 fps; 1.2% of frames slower than 30 fps; longest 1.9 s |
 
@@ -74,6 +74,12 @@ Play, the story's opening played from the start. They cover the whole session, t
 the loading included; the playing alone averaged 45.2 fps over 51 minutes. Card and RAM use stayed level the whole
 hour; the frame rate eased from 49 to 41 as the scenes grew from about 3,500 to 6,300 draws a frame. The tested PC's
 graphics driver had already compiled these shaders once, so a new PC's first loading screen will take longer.
+
+The Steady 30 numbers come from an earlier build, a few days before this release: 90 minutes of play held 30 fps in
+87% of the 5-second stretches, dipping to 20-25 fps where the game was reading the most from disk, with no crash,
+freeze or visual glitch; a later 1 h 45 min session at the cap also ran with no crash or freeze. This release has not
+been measured at the 30 cap yet. It is faster: uncapped, its slowest 10% of moments ran at 35 fps, where an uncapped
+hour on a build from those days ran at 25.6, so it should hold 30 better in the heavy scenes.
 
 ## Known limits
 
