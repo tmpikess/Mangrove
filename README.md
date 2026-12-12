@@ -83,8 +83,12 @@ hour on a build from those days ran at 25.6, so it should hold 30 better in the 
 
 ## Known limits
 
-- Rendering above 2560 × 1440 breaks the picture (blocky tiles and a seam), so the scene is made at 2560 × 1440 and
-  scaled to the screen.
+- Rendering above 2560 × 1440 broke the picture (blocky tiles and a seam), so the play setups make the scene at
+  2560 × 1440 and scale it to the screen. The fix (big dispatches in four parts, see [CHANGES](CHANGES.md)) is in
+  this release but a full 4K render has not been played yet: to try it, make a setup with an upscaler at scale 1.
+- The launcher sets the output to fit your main screen; only 3840 × 2160 output was tested. Every output size is
+  16:9, so on an ultrawide or 16:10 screen the game plays in a window unless Fill the screen is turned on (it
+  stretches).
 - Short pauses still happen; the longest in the measured first run was 1.9 s.
 - The first start is slow while shaders are made: the menu and the first loading screen wait until they are.
 

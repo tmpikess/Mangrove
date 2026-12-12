@@ -24,7 +24,22 @@ fixes: what each one does, whether it is on, and what it measured.
 
 Most changes have a switch. The launcher sets them; its Settings screen lists them.
 
-## This release: 1212c (2026-12-12)
+## This release: 1212d (2026-12-12)
+
+- **Follows your screen.** The launcher reads your main screen (where the game's window opens) and, by default
+  ("Match my screen"), sets the output to the largest of the game's sizes that fits it: 3840 × 2160 on a 4K
+  screen, 2560 × 1440 on a 1440p or 3440 × 1440 screen, 1920 × 1080 on a 1080p screen. Before, every PC got
+  3840 × 2160 output, so a smaller screen did 4K's work and scaled it down. Settings > Screen shows the screen,
+  the output and the size drawn, and any of the five sizes can still be picked.
+- **Fill the screen.** The game's window starts borderless over the main screen, as Alt+Enter makes it (Alt+Enter
+  still switches back). On by default for 16:9 screens; off for other shapes, where the 16:9 picture would stretch.
+- This PC shows the main screen. Only 3840 × 2160 output was tested; other sizes are the game's own and untested.
+- **True 4K render: fix in, not tested.** A full 3840 × 2160 render (an upscaler at scale 1) broke the picture
+  in 12-10 tests. Big dispatches in four parts (below) is the fix for it, already in 1212c; the launcher no
+  longer calls that setup broken, but it has not been played at 4K yet.
+- Not yet played on the tested PC as a whole session; the runtime changed only in the window code.
+
+## 1212c (2026-12-12)
 
 The first release. What sets it apart from the builds before it:
 
