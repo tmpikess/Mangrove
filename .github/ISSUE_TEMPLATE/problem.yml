@@ -1,0 +1,49 @@
+name: A problem
+description: Something in Mangrove went wrong, or ran worse than it should.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mangrove is made and tested on one PC (see the README). Reports from other PCs help most.
+        Keep the report about Mangrove: no game names, pictures or game files. Reports that have them are edited or closed.
+  - type: input
+    id: card
+    attributes:
+      label: Graphics card and driver
+      placeholder: Radeon RX 9070 XT, 32.0.32029
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: Processor, RAM and Windows
+      placeholder: Ryzen 7 7800X3D, 32 GB, Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Play setup
+      description: The setup you pressed Play with, and anything you changed in Profiles or Settings.
+      placeholder: Steady 30
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, when (at the start, after N minutes), and whether it happens again.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: The session's log
+      description: In Mangrove, Sessions, the session, Open log. Drag the file here.
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before sending
+      options:
+        - label: This report names no game and has no game pictures or files.
+          required: true

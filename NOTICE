@@ -1,0 +1,59 @@
+Mangrove
+Copyright (C) 2026 tmpikess and the Mangrove contributors
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any
+later version. It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the LICENSE file for the full terms.
+
+Mangrove contains no game files, code or assets.
+
+
+1. The Mangrove runtime (runtime/)
+----------------------------------
+Built on earlier free software under the GNU GPL and changed by the Mangrove contributors from 2026-12-06 on.
+The authors of that software are credited in the launcher (the mark at the top left), and their copyright
+notices are kept in the source files.
+
+
+2. Third-party code inside the runtime
+-----------------------------------------
+- D3D12 Memory Allocator
+  Copyright (c) 2019-2026 Advanced Micro Devices, Inc. MIT License. Its NOTICES.txt holds further notices.
+- NVIDIA Image Scaling
+  Copyright (c) 2022 NVIDIA CORPORATION & AFFILIATES. MIT License; its LICENSE.txt is in the source beside it.
+- Texture decoding
+  Copyright (C) 2007-2026 Advanced Micro Devices, Inc. MIT License; the notice is at the top of its source file.
+- Rust crates. The runtime is built with 96 crates and the launcher with 444, each under its own license
+  (most MIT or Apache-2.0). Each release includes THIRD-PARTY.txt with every crate, its version and its license text.
+
+
+3. The launcher (launcher/)
+---------------------------
+Written for Mangrove. GPL-3.0-or-later.
+
+- Tauri, by the Tauri Programme within The Commons Conservancy. Apache-2.0 or MIT. https://github.com/tauri-apps/tauri
+- The launcher's window uses Microsoft Edge WebView2, which is part of Windows and not included.
+
+
+4. Files in the release zip beside the two programs
+---------------------------------------------------
+- AMD FidelityFX upscaler and frame generation (fsr/amd_fidelityfx_*.dll)
+  Copyright (c) Advanced Micro Devices, Inc. MIT License (AMD FidelityFX SDK).
+- Direct3D 12 Agility SDK runtime (D3D12/D3D12Core.dll)
+  Copyright (c) Microsoft Corporation. Redistributed under the Agility SDK's license terms.
+
+
+5. Used on your PC to make replacement shaders from your copy
+-------------------------------------------------------------
+- dxil-spirv. Copyright (c) 2019-2022 Hans-Kristian Arntzen for Valve Corporation. MIT License.
+  https://github.com/HansKristian-Work/dxil-spirv
+- SPIRV-Cross, by the Khronos Group and its contributors. Apache-2.0. https://github.com/KhronosGroup/SPIRV-Cross
+
+
+6. Names
+--------
+Windows, DirectX and Direct3D are trademarks of Microsoft Corporation. Radeon, Ryzen and FidelityFX are
+trademarks of Advanced Micro Devices, Inc. NVIDIA is a trademark of NVIDIA Corporation. They are named only to
+say what Mangrove runs on. Mangrove is not affiliated with or endorsed by Microsoft, AMD, NVIDIA, or any game's
+developer or publisher.

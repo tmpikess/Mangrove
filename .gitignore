@@ -1,0 +1,17 @@
+# Build output
+target/
+target-*/
+.rustc_info.json
+
+# Built programs and debug files: these go in a release zip, never in the source
+*.exe
+*.dll
+*.pdb
+
+# A player's own files
+logs/
+data/
+cache/
+saves/
+save-backups/
+profiles.json
