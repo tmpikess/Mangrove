@@ -24,8 +24,9 @@ notices are kept in the source files.
   Copyright (c) 2022 NVIDIA CORPORATION & AFFILIATES. MIT License; its LICENSE.txt is in the source beside it.
 - Texture decoding
   Copyright (C) 2007-2026 Advanced Micro Devices, Inc. MIT License; the notice is at the top of its source file.
-- Rust crates. The runtime is built with 96 crates and the launcher with 444, each under its own license
-  (most MIT or Apache-2.0). Each release includes THIRD-PARTY.txt with every crate, its version and its license text.
+- Rust crates. The runtime is built with 64 crates and the launcher with 217 (247 different ones), each under its
+  own license (most MIT or Apache-2.0). THIRD-PARTY.txt, in each release zip, lists every crate with its version
+  and license text, and holds the full notices of the three items above.
 
 
 3. The launcher (launcher/)
